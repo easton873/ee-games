@@ -263,6 +263,18 @@
   @media (max-width: 900px) {
     .page { grid-template-columns: 1fr; padding: 20px; }
     .game-title-bar, .game-column, .sidebar { grid-column: 1; }
+    .tab { flex: 1; text-align: center; }
+  }
+
+  @media (max-width: 600px) {
+    .page { padding: 12px; gap: 14px; }
+    .header-actions { display: none; }
+    .breadcrumb .sep { display: none; }
+    .breadcrumb a[href="index.html"] { display: none; }
+    .game-window-bar { padding: 6px 10px; }
+    .window-title { display: none; }
+    .tab-content { padding: 16px; }
+    .tab { padding: 12px 8px; }
   }
 
   .game-window:fullscreen .game-window-bar { display: none; }
@@ -293,7 +305,7 @@
         {% for tag in game.tags %}
           <span class="tag tag-{{ tag }}">{{ tag | upper }}</span>
         {% endfor %}
-        <span class="meta-stat">★ <span class="val" style="color:var(--accent3)">{{ game.ratingNum }}</span>&nbsp;/ 5</span>
+        <span class="meta-stat">by <span class="val" style="color:var(--accent3)">{{ game.author }}</span></span>
       </div>
     </div>
   </div>

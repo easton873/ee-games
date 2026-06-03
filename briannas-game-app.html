@@ -31,7 +31,6 @@
     font-size: 20px;
     min-height: 100vh;
     overflow-x: hidden;
-    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Crect x='0' y='0' width='8' height='8' fill='%2300ff88'/%3E%3Crect x='8' y='8' width='8' height='8' fill='%2300ff88'/%3E%3C/svg%3E") 4 4, crosshair;
   }
 
   body::before {
@@ -212,42 +211,19 @@
   }
 
   .store-btn {
-    font-family: 'Press Start 2P', monospace;
-    font-size: 9px;
-    padding: 14px 22px;
-    cursor: pointer;
-    letter-spacing: 1px;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    transition: transform 0.05s, box-shadow 0.05s;
+    display: inline-block;
+    transition: transform 0.1s, opacity 0.1s;
     text-decoration: none;
   }
 
-  .store-btn-ios {
-    background: var(--accent4);
-    color: var(--bg);
-    border: none;
-    box-shadow: 4px 4px 0 #012040;
+  .store-btn img {
+    height: 52px;
+    display: block;
   }
 
-  .store-btn-ios:hover {
+  .store-btn:hover {
     transform: translate(-2px, -2px);
-    box-shadow: 6px 6px 0 #012040;
-  }
-
-  .store-btn-android {
-    background: transparent;
-    color: var(--accent);
-    border: 2px solid var(--accent);
-    box-shadow: 4px 4px 0 #003320;
-  }
-
-  .store-btn-android:hover {
-    background: var(--accent);
-    color: var(--bg);
-    transform: translate(-2px, -2px);
-    box-shadow: 6px 6px 0 #003320;
+    opacity: 0.85;
   }
 
   /* ========== SCREENSHOTS ========== */
@@ -370,8 +346,8 @@
     <h2>DOWNLOAD</h2>
     <p>Free to download and play on iOS and Android. No account needed.</p>
     <div class="store-btns">
-      <a class="store-btn store-btn-ios" href="https://www.google.com/url?q=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fbriannas-game%2Fid6746496583&sa=D&sntz=1&usg=AOvVaw1H7-v2HoBRt_nLTax4_wNn" target="_blank" rel="noopener">🍎 &nbsp; APP STORE</a>
-      <a class="store-btn store-btn-android" href="https://play.google.com/store/apps/details?id=com.easton.brianna&pcampaignid=web_share" target="_blank" rel="noopener">🤖 &nbsp; GOOGLE PLAY</a>
+      <a class="store-btn store-btn-ios" href="https://www.google.com/url?q=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fbriannas-game%2Fid6746496583&sa=D&sntz=1&usg=AOvVaw1H7-v2HoBRt_nLTax4_wNn" target="_blank" rel="noopener"><img src="images/download-on-the-app-store.svg" alt="Download on the App Store"></a>
+      <a class="store-btn store-btn-android" href="https://play.google.com/store/apps/details?id=com.easton.brianna&pcampaignid=web_share" target="_blank" rel="noopener"><img src="images/get-it-on-google-play.svg" alt="Get it on Google Play"></a>
     </div>
   </div>
 

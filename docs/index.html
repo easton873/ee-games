@@ -90,6 +90,10 @@
 
   .btn-ghost:hover { border-color: var(--accent4); color: var(--accent4); }
 
+  @media (max-width: 600px) {
+    header { padding: 0 14px; }
+  }
+
   
   body {
     animation: flicker 8s infinite;
@@ -248,9 +252,8 @@
 
   .card-title { font-family: 'Press Start 2P', monospace; font-size: 10px; color: var(--text); line-height: 1.7; letter-spacing: 0.5px; }
   .card-desc { color: var(--muted); font-size: 18px; line-height: 1.4; flex: 1; }
-  .card-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 8px; border-top: 1px solid var(--border); }
-  .card-plays { color: var(--muted); font-size: 16px; display: flex; align-items: center; gap: 4px; }
-  .card-rating { color: var(--accent3); font-size: 18px; letter-spacing: 2px; }
+  .card-footer { display: flex; align-items: center; padding-top: 8px; border-top: 1px solid var(--border); }
+  .card-author { color: var(--muted); font-size: 16px; display: flex; align-items: center; gap: 4px; }
 
   /* Thumbnail backgrounds */
   .thumb-space { background: linear-gradient(160deg, #000510 0%, #001035 60%, #050022 100%); }
@@ -260,7 +263,7 @@
   .thumb-platform { background: linear-gradient(160deg, #001500 0%, #003000 50%, #000a00 100%); }
   .thumb-fight { background: linear-gradient(160deg, #200000 0%, #450000 50%, #100000 100%); }
 
-  .thumb-deco { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 52px; opacity: 0.7; filter: drop-shadow(0 0 12px currentColor); animation: float 3s ease-in-out infinite; }
+  .thumb-deco { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 52px; opacity: 0.7; filter: drop-shadow(0 0 12px currentColor); }
 
   .new-badge { position: absolute; top: 0; right: 0; font-family: 'Press Start 2P', monospace; font-size: 7px; background: var(--accent2); color: #fff; padding: 4px 7px; letter-spacing: 0.5px; }
 
@@ -277,7 +280,7 @@
   footer .footer-links a { color: var(--muted); text-decoration: none; font-size: 18px; transition: color 0.1s; }
   footer .footer-links a:hover { color: var(--accent); }
 
-  @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+
   @keyframes slide-in { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
 
@@ -334,14 +337,14 @@
         <div class="stars" id="stars"></div>
         <div class="thumb-deco" style="color:#00ff88; font-size:64px; position:relative; z-index:1;">
           
-            <img src="images/icons/ultimate-button-clicker.png" style="width:100%;height:100%;object-fit:contain;image-rendering:pixelated;">
+            <img src="images/icons/briannas-game.png" style="width:100%;height:100%;object-fit:contain;image-rendering:pixelated;">
           
         </div>
       </div>
       <div class="featured-info">
-        <div class="featured-title">ULTIMATE BUTTON CLICKER</div>
-        <div class="featured-desc">Click the button. Keep clicking. How high can your score go?</div>
-        <button class="play-btn" onclick="window.location.href='ultimate-button-clicker.html'">▶ &nbsp; PLAY NOW</button>
+        <div class="featured-title">BRIANNA&#39;S GAME</div>
+        <div class="featured-desc">A merger game</div>
+        <button class="play-btn" onclick="window.location.href='briannas-game.html'">▶ &nbsp; PLAY NOW</button>
       </div>
     </div>
   </div>
@@ -397,7 +400,7 @@
 </footer>
 
 <script>
-  const games = [{"id":1,"slug":"ultimate-button-clicker","title":"ULTIMATE BUTTON CLICKER","windowTitle":"ULTIMATE BUTTON CLICKER","desc":"Click the button. Keep clicking. How high can your score go?","tags":["arcade"],"thumb":"thumb-space","cardIconType":"image","cardIcon":"images/icons/ultimate-button-clicker.png","sidebarIcon":"👆","sidebarMeta":"ARCADE · CLICKER","plays":"—","rating":"★★★★★","ratingNum":"5.0","isNew":true,"featured":true,"iframeUrl":"https://white-bush-09dc4d31e.5.azurestaticapps.net/","accentColor":"#00ff88","placeholderBg":"radial-gradient(ellipse at center, #001a0d 0%, #000510 60%, #000 100%)","pulseBoxShadow1":"0 0 30px rgba(0,255,136,0.3)","pulseBoxShadow2":"0 0 50px rgba(0,255,136,0.6)","genre":"ARCADE / CLICKER","difficulty":"★☆☆☆☆","mobile":"✓ SUPPORTED","about":["The button is right there","Click it and then upgrade so you can get even more clicks and upgrades","Go to new levels, unlock long lasting upgrades that persist from level to level.","And have fun, that's important too."],"controls":[{"key":"CLICK","label":"Click the button"},{"key":"MOUSE","label":"Navigate menus"}]},{"id":2,"slug":"avoid-the-walls","title":"AVOID THE WALLS","windowTitle":"AVOID THE WALLS RUNNER","desc":"Well, don't run into any walls and you'll win","tags":["action","arcade"],"thumb":"thumb-fight","cardIconType":"image","cardIcon":"images/icons/avoid-the-walls.png","sidebarIcon":"🏃","sidebarMeta":"ACTION · ARCADE","plays":"—","rating":"★★★★☆","ratingNum":"4.8","isNew":true,"featured":false,"iframeUrl":"https://easton873.github.io/avoid-the-walls-runner/","accentColor":"#ff3e6c","placeholderBg":"radial-gradient(ellipse at center, #1a0000 0%, #0d0005 60%, #000 100%)","pulseBoxShadow1":"0 0 30px rgba(255,62,108,0.3)","pulseBoxShadow2":"0 0 50px rgba(255,62,108,0.6)","genre":"ACTION / RUNNER","difficulty":"★★★★☆","mobile":"✓ SUPPORTED","about":["So basically you are a cube and every where you go you leave a trail of walls","And everybody else around you does the same thing","Your task is simple, avoid the walls"],"controls":[{"key":"←→","label":"Move left / right"},{"key":"↑↓","label":"Move up / down"},{"key":"MOUSE","label":"Navigate / steer"}]},{"id":3,"slug":"lemonade-stand","title":"LEMONADE STAND","windowTitle":"LEMONADE STAND","desc":"Run your own lemonade stand and make bookoo bucks","tags":["strategy"],"thumb":"thumb-dungeon","cardIconType":"emoji","cardIcon":"🍋","sidebarIcon":"🍋","sidebarMeta":"STRATEGY","plays":"—","rating":"★★★★☆","ratingNum":"4.7","isNew":false,"featured":false,"iframeUrl":"https://easton873.github.io/lemonade-stand/","accentColor":"#ffe033","placeholderBg":"radial-gradient(ellipse at center, #1a1200 0%, #0a0800 60%, #000 100%)","pulseBoxShadow1":"0 0 30px rgba(255,224,51,0.3)","pulseBoxShadow2":"0 0 50px rgba(255,224,51,0.6)","genre":"STRATEGY","difficulty":"★★☆☆☆","mobile":"✓ SUPPORTED","about":["Start your empire one cup at a time","Manage your lemonade stand by setting the right price, buying supplies, and reading the weather. Too expensive and nobody buys. Too cheap and you lose money. Get it just right and watch the profits roll in.","And learn semi-good business principles"],"controls":[{"key":"MOUSE","label":"All controls"},{"key":"CLICK","label":"Confirm / buy"}]},{"id":4,"slug":"briannas-game","title":"BRIANNA'S GAME","windowTitle":"BRIANNA'S GAME","desc":"A merger game","tags":["arcade"],"thumb":"thumb-platform","cardIconType":"image","cardIcon":"images/icons/briannas-game.png","sidebarIcon":"🎮","sidebarMeta":"ARCADE","plays":"—","rating":"★★★★★","ratingNum":"5.0","isNew":false,"featured":false,"iframeUrl":"https://green-forest-0fb98ed10.3.azurestaticapps.net/","accentColor":"#c864ff","placeholderBg":"radial-gradient(ellipse at center, #0d0020 0%, #060010 60%, #000 100%)","pulseBoxShadow1":"0 0 30px rgba(200,100,255,0.3)","pulseBoxShadow2":"0 0 50px rgba(200,100,255,0.6)","genre":"ARCADE","difficulty":"★★★☆☆","mobile":"✓ SUPPORTED","about":["A merger game that is also available on iOS and Android","Jump in and see what it's all about — there's only one way to find out."],"controls":[{"key":"MOUSE","label":"Navigate / interact"},{"key":"CLICK","label":"Confirm actions"}]}];
+  const games = [{"id":1,"slug":"ultimate-button-clicker","title":"ULTIMATE BUTTON CLICKER","windowTitle":"ULTIMATE BUTTON CLICKER","desc":"Click the button. Keep clicking. How high can your score go?","tags":["arcade"],"thumb":"thumb-space","cardIconType":"image","cardIcon":"images/icons/ultimate-button-clicker.png","sidebarIcon":"👆","sidebarMeta":"ARCADE · CLICKER","author":"EE Games","isNew":false,"featured":false,"iframeUrl":"https://white-bush-09dc4d31e.5.azurestaticapps.net/","accentColor":"#00ff88","placeholderBg":"radial-gradient(ellipse at center, #001a0d 0%, #000510 60%, #000 100%)","pulseBoxShadow1":"0 0 30px rgba(0,255,136,0.3)","pulseBoxShadow2":"0 0 50px rgba(0,255,136,0.6)","genre":"ARCADE / CLICKER","difficulty":"★☆☆☆☆","mobile":"✓ SUPPORTED","about":["The button is right there","Click it and then upgrade so you can get even more clicks and upgrades","Go to new levels, unlock long lasting upgrades that persist from level to level.","And have fun, that's important too."],"controls":[{"key":"CLICK","label":"Click the button"},{"key":"MOUSE","label":"Navigate menus"}]},{"id":2,"slug":"avoid-the-walls","title":"AVOID THE WALLS","windowTitle":"AVOID THE WALLS RUNNER","desc":"Well, don't run into any walls and you'll win","tags":["action","arcade"],"thumb":"thumb-fight","cardIconType":"image","cardIcon":"images/icons/avoid-the-walls.png","sidebarIcon":"🏃","sidebarMeta":"ACTION · ARCADE","author":"EE Games","isNew":true,"featured":false,"iframeUrl":"https://easton873.github.io/avoid-the-walls-runner/","accentColor":"#ff3e6c","placeholderBg":"radial-gradient(ellipse at center, #1a0000 0%, #0d0005 60%, #000 100%)","pulseBoxShadow1":"0 0 30px rgba(255,62,108,0.3)","pulseBoxShadow2":"0 0 50px rgba(255,62,108,0.6)","genre":"ACTION / RUNNER","difficulty":"★★★★☆","mobile":"✓ SUPPORTED","about":["So basically you are a cube and every where you go you leave a trail of walls","And everybody else around you does the same thing","Your task is simple, avoid the walls"],"controls":[{"key":"←→","label":"Move left / right"},{"key":"↑↓","label":"Move up / down"},{"key":"MOUSE","label":"Navigate / steer"}]},{"id":3,"slug":"lemonade-stand","title":"LEMONADE STAND","windowTitle":"LEMONADE STAND","desc":"Run your own lemonade stand and make bookoo bucks","tags":["strategy"],"thumb":"thumb-dungeon","cardIconType":"emoji","cardIcon":"🍋","sidebarIcon":"🍋","sidebarMeta":"STRATEGY","author":"EE Games","isNew":false,"featured":false,"iframeUrl":"https://easton873.github.io/lemonade-stand/","accentColor":"#ffe033","placeholderBg":"radial-gradient(ellipse at center, #1a1200 0%, #0a0800 60%, #000 100%)","pulseBoxShadow1":"0 0 30px rgba(255,224,51,0.3)","pulseBoxShadow2":"0 0 50px rgba(255,224,51,0.6)","genre":"STRATEGY","difficulty":"★★☆☆☆","mobile":"✓ SUPPORTED","about":["Start your empire one cup at a time","Manage your lemonade stand by setting the right price, buying supplies, and reading the weather. Too expensive and nobody buys. Too cheap and you lose money. Get it just right and watch the profits roll in.","And learn semi-good business principles"],"controls":[{"key":"MOUSE","label":"All controls"},{"key":"CLICK","label":"Confirm / buy"}]},{"id":4,"slug":"briannas-game","title":"BRIANNA'S GAME","windowTitle":"BRIANNA'S GAME","desc":"A merger game","tags":["arcade"],"thumb":"thumb-platform","cardIconType":"image","cardIcon":"images/icons/briannas-game.png","sidebarIcon":"🎮","sidebarMeta":"ARCADE","author":"EE Games","isNew":false,"featured":true,"iframeUrl":"https://green-forest-0fb98ed10.3.azurestaticapps.net/","accentColor":"#c864ff","placeholderBg":"radial-gradient(ellipse at center, #0d0020 0%, #060010 60%, #000 100%)","pulseBoxShadow1":"0 0 30px rgba(200,100,255,0.3)","pulseBoxShadow2":"0 0 50px rgba(200,100,255,0.6)","genre":"ARCADE","difficulty":"★★★☆☆","mobile":"✓ SUPPORTED","about":["A merger game that is also available on iOS and Android","Jump in and see what it's all about — there's only one way to find out."],"controls":[{"key":"MOUSE","label":"Navigate / interact"},{"key":"CLICK","label":"Confirm actions"}]}];
 
   let currentFilter = 'all';
   let currentSearch = '';
@@ -441,8 +444,7 @@
           <div class="card-title">${g.title}</div>
           <div class="card-desc">${g.desc}</div>
           <div class="card-footer">
-            <span class="card-plays">▶ ${g.plays} plays</span>
-            <span class="card-rating">${g.rating}</span>
+            <span class="card-author">by ${g.author}</span>
           </div>
         </div>
       </div>

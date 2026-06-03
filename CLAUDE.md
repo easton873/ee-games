@@ -26,9 +26,7 @@ Static retro-themed game portal. Vanilla HTML5, CSS3, JS — retro pixel aesthet
   cardIcon: "🎮",                     // emoji string OR image path like "images/icons/game.png"
   sidebarIcon: "🎮",                  // always emoji — used in "More Games" sidebar
   sidebarMeta: "ARCADE",             // genre text shown under title in sidebar
-  plays: "—",
-  rating: "★★★★★",
-  ratingNum: "5.0",
+  author: "Author Name",
   isNew: true,
   featured: false,                    // set true to feature on home page (only one should be true)
   iframeUrl: "https://...",           // URL loaded when player clicks PLAY
