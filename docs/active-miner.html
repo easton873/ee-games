@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="logo.png">
-<title>BRIANNA&#39;S GAME — EE GAMES</title>
+<title>ACTIVE MINER — EE GAMES</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323:wght@400&display=swap');
 
@@ -199,7 +199,7 @@
     align-items: center;
     justify-content: center;
     gap: 24px;
-    background: radial-gradient(ellipse at center, #0d0020 0%, #060010 60%, #000 100%);
+    background: radial-gradient(ellipse at center, #1a1200 0%, #000510 60%, #000 100%);
     cursor: pointer;
     z-index: 2;
   }
@@ -208,12 +208,12 @@
 
   .play-icon {
     width: 80px; height: 80px;
-    border: 4px solid #c864ff;
+    border: 4px solid #ffe033;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 32px;
-    box-shadow: 0 0 30px rgba(200,100,255,0.3);
+    box-shadow: 0 0 30px rgba(255,224,51,0.3);
     animation: pulse 2s ease-in-out infinite;
     transition: transform 0.1s;
   }
@@ -221,14 +221,14 @@
   .game-placeholder:hover .play-icon { transform: scale(1.1); }
 
   @keyframes pulse {
-    0%, 100% { box-shadow: 0 0 30px rgba(200,100,255,0.3); }
-    50% { box-shadow: 0 0 50px rgba(200,100,255,0.6); }
+    0%, 100% { box-shadow: 0 0 30px rgba(255,224,51,0.3); }
+    50% { box-shadow: 0 0 50px rgba(255,224,51,0.6); }
   }
 
   .click-to-play {
     font-family: 'Press Start 2P', monospace;
     font-size: 10px;
-    color: #c864ff;
+    color: #ffe033;
     letter-spacing: 2px;
     animation: blink 1.2s step-end infinite;
   }
@@ -236,7 +236,7 @@
   @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
 
   .placeholder-stars { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
-  .pstar { position: absolute; width: 2px; height: 2px; background: #c864ff; animation: twinkle 2s step-end infinite; }
+  .pstar { position: absolute; width: 2px; height: 2px; background: #ffe033; animation: twinkle 2s step-end infinite; }
   @keyframes twinkle { 0%, 100% { opacity: 0.8; } 50% { opacity: 0.1; } }
 
   .info-tabs { border: 2px solid var(--border); background: var(--panel); }
@@ -394,7 +394,7 @@
   <div class="breadcrumb">
     <a href="index.html">GAMES</a>
     <span class="sep">›</span>
-    <span class="current">BRIANNA&#39;S GAME</span>
+    <span class="current">ACTIVE MINER</span>
   </div>
 
   
@@ -409,7 +409,7 @@
 
   <div class="game-title-bar">
     <div class="game-title-left">
-      <h1 class="game-title">BRIANNA&#39;S GAME</h1>
+      <h1 class="game-title">ACTIVE MINER</h1>
       <div class="game-meta">
         
           <span class="tag tag-arcade">ARCADE</span>
@@ -428,7 +428,7 @@
           <div class="dot dot-yellow"></div>
           <div class="dot dot-green"></div>
         </div>
-        <span class="window-title">BRIANNA&#39;S GAME</span>
+        <span class="window-title">ACTIVE MINER</span>
         <button class="fullscreen-btn" onclick="toggleFullscreen()">⛶ FULLSCREEN</button>
       </div>
       <div class="game-frame-container" id="game-frame-container">
@@ -456,9 +456,7 @@
       <div class="tab-content active" id="tab-desc">
         <div class="desc-text">
           
-            <p>A merger game that is also available on iOS and Android</p>
-          
-            <p>Jump in and see what it&#39;s all about — there&#39;s only one way to find out.</p>
+            <p>Play Active Miner right here in your browser.</p>
           
         </div>
       </div>
@@ -467,13 +465,8 @@
         <div class="controls-grid">
           
             <div class="control-item">
-              <span class="key">MOUSE</span>
-              <span class="control-label">Navigate / interact</span>
-            </div>
-          
-            <div class="control-item">
-              <span class="key">CLICK</span>
-              <span class="control-label">Confirm actions</span>
+              <span class="key">IN-GAME</span>
+              <span class="control-label">Follow the on-screen instructions</span>
             </div>
           
         </div>
@@ -505,7 +498,7 @@
         </div>
         <div class="info-row">
           <span class="info-key">MOBILE</span>
-          <span class="info-val">✓ SUPPORTED</span>
+          <span class="info-val">UNTESTED</span>
         </div>
       </div>
     </div>
@@ -515,45 +508,30 @@
       <div class="more-games-list">
         
           
-            <a class="more-game-item" href="ultimate-button-clicker.html">
+            <a class="more-game-item" href="multiplayer-trevor.html">
               <div class="more-game-thumb thumb-space">
                 
-                  <img src="images/icons/ultimate-button-clicker.png" alt="ULTIMATE BUTTON CLICKER" style="width:100%;height:100%;object-fit:contain;">
+                  🎮
                 
               </div>
               <div class="more-game-info">
-                <div class="more-game-title">ULTIMATE BUTTON CLICKER</div>
-                <div class="more-game-meta">ARCADE · CLICKER</div>
+                <div class="more-game-title">MULTIPLAYER TREVOR</div>
+                <div class="more-game-meta">ARCADE</div>
               </div>
               <span class="more-game-arrow">›</span>
             </a>
           
         
           
-            <a class="more-game-item" href="avoid-the-walls.html">
+            <a class="more-game-item" href="multiplayer-drew.html">
               <div class="more-game-thumb thumb-fight">
                 
-                  <img src="images/icons/avoid-the-walls.png" alt="AVOID THE WALLS" style="width:100%;height:100%;object-fit:contain;">
+                  🕹️
                 
               </div>
               <div class="more-game-info">
-                <div class="more-game-title">AVOID THE WALLS</div>
-                <div class="more-game-meta">ACTION · ARCADE</div>
-              </div>
-              <span class="more-game-arrow">›</span>
-            </a>
-          
-        
-          
-            <a class="more-game-item" href="lemonade-stand.html">
-              <div class="more-game-thumb thumb-dungeon">
-                
-                  🍋
-                
-              </div>
-              <div class="more-game-info">
-                <div class="more-game-title">LEMONADE STAND</div>
-                <div class="more-game-meta">STRATEGY</div>
+                <div class="more-game-title">MULTIPLAYER DREW</div>
+                <div class="more-game-meta">ARCADE</div>
               </div>
               <span class="more-game-arrow">›</span>
             </a>
@@ -584,7 +562,7 @@
     const iframe = document.getElementById('game-iframe');
     placeholder.classList.add('hidden');
     iframe.style.display = 'block';
-    iframe.src = 'https://green-forest-0fb98ed10.3.azurestaticapps.net/';
+    iframe.src = 'https://activeminer.eastongibson.com/';
   }
 
   function switchTab(id, btn) {
