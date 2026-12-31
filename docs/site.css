@@ -39,3 +39,10 @@ dt { font-weight: 600; margin-top: 8px; }
 .content-panel p { margin-bottom: 12px; }
 .content-panel ul { padding-left: 20px; margin-bottom: 12px; }
 .highlight-box, .info-box { border-left: 3px solid var(--accent); padding-left: 16px; margin: 16px 0; }
+
+/* No sideways scrolling on narrow screens. */
+html, body { overflow-x: hidden; overflow-x: clip; }
+body { overflow-wrap: break-word; }
+.inline-link { overflow-wrap: anywhere; }
+header { flex-wrap: nowrap; }
+.logo { white-space: nowrap; }

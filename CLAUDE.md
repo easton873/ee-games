@@ -41,6 +41,7 @@ Add an entry to `src/_data/games.js`, then run `npm run build`.
 | `src/_includes/base.njk` | Shared header and footer for generated pages |
 | `src/_includes/game-page.njk` | Game page layout |
 | `site.css` | Shared styles |
+| `nav.js` | Moves menu links into a "More" dropdown on narrow screens |
 | `about.html` / `support.html` | Info pages, each with its own copy of the header and footer |
 | `briannas-game-app.html` | Unlisted. Keep its URL working: printed QR codes and promo material link to the site |
 | `privacy-policy.html` | Unlisted. The App Store and Google Play link to it; keep its URL |

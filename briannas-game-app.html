@@ -305,6 +305,11 @@
   footer .footer-links a:hover {
     color: var(--accent);
   }
+  /* No sideways scrolling on narrow screens. */
+  html, body { overflow-x: hidden; overflow-x: clip; }
+  header { gap: 16px; }
+  header .logo { white-space: nowrap; }
+  @media (max-width: 600px) { header { padding: 0 16px; } header .logo { font-size: 11px; gap: 8px; } .screenshot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
 </head>
 <body>
@@ -408,5 +413,6 @@
   </ul>
 </footer>
 
+<script src="nav.js"></script>
 </body>
 </html>
