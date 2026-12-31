@@ -8,7 +8,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("about.html");
   eleventyConfig.addPassthroughCopy("support.html");
   eleventyConfig.addPassthroughCopy("privacy-policy.html");
-  eleventyConfig.addPassthroughCopy("apps.html");
+  eleventyConfig.addPassthroughCopy("privacy.html");
   eleventyConfig.addPassthroughCopy("briannas-game-app.html");
 
   return {
