@@ -2,55 +2,31 @@
 
 ## Project Overview
 
-Static retro-themed game portal. Vanilla HTML5, CSS3, JS — retro pixel aesthetic with no runtime framework. Uses **Eleventy (11ty)** to generate HTML from Nunjucks templates and a single games data file.
+Static site for EE Games. The home page promotes Multiplayer Trevor (in development for Steam); games are listed on `games.html`. Vanilla HTML, CSS and JS, generated with **Eleventy (11ty)**.
 
-**Build:** `npm run build` → outputs to `docs/`
-**Dev server:** `npm run dev` → live-reloading dev server at `localhost:8080`
+Avoid AI-generated art and assets. Use clearly labelled placeholders until real ones exist.
+
+**Build:** `npm run build` → outputs to `docs/` (committed to the repo)
+**Dev server:** `npm run dev` → `localhost:8080`
 
 ---
 
-## Adding a New Game
+## Adding a Game
 
-**Only one step: add an entry to `src/_data/games.js`.**
+Add an entry to `src/_data/games.js`, then run `npm run build`.
 
 ```javascript
 {
-  id: <next number>,
-  slug: "my-game-name",               // becomes my-game-name.html
-  title: "MY GAME NAME",
-  windowTitle: "MY GAME NAME",        // shown in the macOS window chrome
-  desc: "Short description for cards",
-  tags: ["arcade"],                   // Options: arcade, puzzle, action, platformer, strategy
-  thumb: "thumb-space",               // CSS class for card background color
-  cardIconType: "emoji",              // "emoji" or "image"
-  cardIcon: "🎮",                     // emoji string OR image path like "images/icons/game.png"
-  sidebarIcon: "🎮",                  // always emoji — used in "More Games" sidebar
-  sidebarMeta: "ARCADE",             // genre text shown under title in sidebar
-  author: "Author Name",
-  isNew: true,
-  featured: false,                    // set true to feature on home page (only one should be true)
-  iframeUrl: "https://...",           // URL loaded when player clicks PLAY
-  accentColor: "#00ff88",             // color for play button border, stars, click-to-play text
-  placeholderBg: "radial-gradient(ellipse at center, #001a0d 0%, #000510 60%, #000 100%)",
-  pulseBoxShadow1: "0 0 30px rgba(0,255,136,0.3)",
-  pulseBoxShadow2: "0 0 50px rgba(0,255,136,0.6)",
-  genre: "ARCADE / CLICKER",         // shown in sidebar Game Info box
-  difficulty: "★☆☆☆☆",
-  mobile: "✓ SUPPORTED",
-  about: [                            // each string = one paragraph in Description tab
-    "First paragraph.",
-    "Second paragraph."
-  ],
-  controls: [                         // each entry = one key/label row in Controls tab
-    { key: "CLICK", label: "Click the button" },
-    { key: "MOUSE", label: "Navigate menus" }
-  ]
+  slug: "my-game",              // becomes my-game.html
+  title: "My Game",
+  desc: "Short description for the games page",
+  author: "EE Games",
+  hidden: true,                 // optional: build the page but don't list it
+  iframeUrl: "https://...",     // loaded when the player clicks Play
+  about: ["One string per paragraph."],
+  controls: [{ key: "CLICK", label: "What it does" }]
 }
 ```
-
-Then run `npm run build`. The game page, home page card, and "More Games" sidebar on every other page all update automatically.
-
-**Optional:** Add a card icon image at `images/icons/my-game-name.png` and reference it with `cardIconType: "image"` and `cardIcon: "images/icons/my-game-name.png"`.
 
 ---
 
@@ -58,59 +34,12 @@ Then run `npm run build`. The game page, home page card, and "More Games" sideba
 
 | Path | Purpose |
 |------|---------|
-| `src/_data/games.js` | **Single source of truth** — all game metadata |
-| `src/_includes/base.njk` | Shared HTML shell: `<head>`, CSS variables, header, body |
-| `src/_includes/game-page.njk` | Game page layout template (extends base.njk) |
-| `src/game.njk` | Pagination driver — generates one HTML page per game in `games.js` |
-| `src/index.njk` | Home page template (extends base.njk) |
-| `docs/` | Build output — deploy this directory (git-ignored) |
-| `about.html` / `support.html` / `privacy-policy.html` / `apps.html` | Info pages (passed through as-is) |
-| `images/` | Static assets (passed through to `docs/`) |
-
----
-
-## Key Patterns
-
-### CSS Variables (defined in `src/_includes/base.njk`)
-
-```css
---accent: #00ff88   /* neon green */
---accent2: #ff3e6c  /* neon pink */
---accent3: #ffe033  /* neon yellow */
---accent4: #3eb8ff  /* cyan */
-```
-
-### Thumb classes (card background gradients)
-
-```
-thumb-space, thumb-dungeon, thumb-puzzle, thumb-race, thumb-platform, thumb-fight
-```
-
-### Tag classes
-
-```html
-<span class="tag tag-arcade">ARCADE</span>
-<span class="tag tag-action">ACTION</span>
-<span class="tag tag-puzzle">PUZZLE</span>
-<span class="tag tag-strategy">STRATEGY</span>
-<span class="tag tag-platformer">PLATFORMER</span>
-```
-
-### Per-game accent color
-
-Each game gets a custom `accentColor` which controls:
-- The play button border and glow
-- The "CLICK TO PLAY" text color
-- The twinkling star particles on the placeholder
-
-Match `pulseBoxShadow1`/`pulseBoxShadow2` rgba values to the accent color.
-
----
-
-## Styling Conventions
-
-- Fonts: **Press Start 2P** for headings/buttons, **VT323** for body text
-- Shared CSS lives in `base.njk` and `game-page.njk` — not per-file anymore
-- CRT scanline effect via `body::before` pseudo-element
-- Pixel-art cursor defined in `index.njk` (home page only)
-- Buttons use offset `box-shadow` for 3D "pressed" feel; hover shifts with `transform: translate(-2px, -2px)`
+| `src/_data/games.js` | Game list |
+| `src/_data/site.js` | Steam wishlist and form URLs (empty shows a placeholder) |
+| `src/index.njk` | Home page (promo) |
+| `src/games.njk` | Games page |
+| `src/_includes/base.njk` | Shared header and footer for generated pages |
+| `src/_includes/game-page.njk` | Game page layout |
+| `site.css` | Shared styles |
+| `about.html` / `support.html` / `privacy-policy.html` | Info pages, each with its own copy of the header and footer |
+| `apps.html` / `briannas-game-app.html` | Unlisted. Keep their URLs working: printed QR codes and promo material link to the site |

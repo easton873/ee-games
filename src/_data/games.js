@@ -1,27 +1,10 @@
 module.exports = [
   {
-    id: 1,
     slug: "multiplayer-trevor",
-    title: "MULTIPLAYER TREVOR",
-    windowTitle: "MULTIPLAYER TREVOR",
+    title: "Multiplayer Trevor",
     desc: "Play Multiplayer Trevor in your browser",
-    tags: ["arcade"],
-    thumb: "thumb-space",
-    cardIconType: "emoji",
-    cardIcon: "🎮",
-    sidebarIcon: "🎮",
-    sidebarMeta: "ARCADE",
     author: "EE Games",
-    isNew: true,
-    featured: true,
     iframeUrl: "https://multiplayertrevor.eastongibson.com/",
-    accentColor: "#00ff88",
-    placeholderBg: "radial-gradient(ellipse at center, #001a0d 0%, #000510 60%, #000 100%)",
-    pulseBoxShadow1: "0 0 30px rgba(0,255,136,0.3)",
-    pulseBoxShadow2: "0 0 50px rgba(0,255,136,0.6)",
-    genre: "ARCADE",
-    difficulty: "★★★☆☆",
-    mobile: "UNTESTED",
     about: [
       "Play Multiplayer Trevor right here in your browser."
     ],
@@ -30,28 +13,11 @@ module.exports = [
     ]
   },
   {
-    id: 2,
     slug: "multiplayer-drew",
-    title: "MULTIPLAYER DREW",
-    windowTitle: "MULTIPLAYER DREW",
+    title: "Multiplayer Drew",
     desc: "Play Multiplayer Drew in your browser",
-    tags: ["arcade"],
-    thumb: "thumb-fight",
-    cardIconType: "emoji",
-    cardIcon: "🕹️",
-    sidebarIcon: "🕹️",
-    sidebarMeta: "ARCADE",
     author: "EE Games",
-    isNew: true,
-    featured: false,
     iframeUrl: "https://multiplayerdrew.eastongibson.com/",
-    accentColor: "#ff3e6c",
-    placeholderBg: "radial-gradient(ellipse at center, #1a0000 0%, #000510 60%, #000 100%)",
-    pulseBoxShadow1: "0 0 30px rgba(255,62,108,0.3)",
-    pulseBoxShadow2: "0 0 50px rgba(255,62,108,0.6)",
-    genre: "ARCADE",
-    difficulty: "★★★☆☆",
-    mobile: "UNTESTED",
     about: [
       "Play Multiplayer Drew right here in your browser."
     ],
@@ -60,33 +26,32 @@ module.exports = [
     ]
   },
   {
-    id: 3,
     slug: "active-miner",
-    title: "ACTIVE MINER",
-    windowTitle: "ACTIVE MINER",
+    title: "Active Miner",
     desc: "Play Active Miner in your browser",
-    tags: ["arcade"],
-    thumb: "thumb-dungeon",
-    cardIconType: "emoji",
-    cardIcon: "⛏️",
-    sidebarIcon: "⛏️",
-    sidebarMeta: "ARCADE",
     author: "EE Games",
-    isNew: true,
-    featured: false,
     iframeUrl: "https://activeminer.eastongibson.com/",
-    accentColor: "#ffe033",
-    placeholderBg: "radial-gradient(ellipse at center, #1a1200 0%, #000510 60%, #000 100%)",
-    pulseBoxShadow1: "0 0 30px rgba(255,224,51,0.3)",
-    pulseBoxShadow2: "0 0 50px rgba(255,224,51,0.6)",
-    genre: "ARCADE",
-    difficulty: "★★★☆☆",
-    mobile: "UNTESTED",
     about: [
       "Play Active Miner right here in your browser."
     ],
     controls: [
       { key: "IN-GAME", label: "Follow the on-screen instructions" }
+    ]
+  },
+  {
+    slug: "briannas-game",
+    title: "Brianna's Game",
+    desc: "A merger game",
+    author: "EE Games",
+    hidden: true,                // page is built but not listed anywhere
+    iframeUrl: "https://green-forest-0fb98ed10.3.azurestaticapps.net/",
+    about: [
+      "A merger game that is also available on iOS and Android",
+      "Jump in and see what it's all about — there's only one way to find out."
+    ],
+    controls: [
+      { key: "MOUSE", label: "Navigate / interact" },
+      { key: "CLICK", label: "Confirm actions" }
     ]
   },
   // {

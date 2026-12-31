@@ -1,0 +1,19 @@
+---
+pageTitle: "Games — EE Games"
+permalink: "games.html"
+---
+{% extends "base.njk" %}
+
+{% block content %}
+<section>
+  <h2>Games</h2>
+  <div class="grid">
+    {% for g in games %}{% if not g.hidden %}
+      <a class="card" href="{{ g.slug }}.html">
+        <h3>{{ g.title }}</h3>
+        <p>{{ g.desc }}</p>
+      </a>
+    {% endif %}{% endfor %}
+  </div>
+</section>
+{% endblock %}
