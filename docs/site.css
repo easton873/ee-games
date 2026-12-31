@@ -58,3 +58,5 @@ header { flex-wrap: nowrap; }
   .about-hero .mascot { grid-column: 1; grid-row: 1; width: 112px; height: 112px; margin-bottom: 16px; }
   .about-hero > :not(.mascot) { grid-row: auto; }
 }
+
+.clip { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; image-rendering: pixelated; }
