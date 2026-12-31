@@ -38,22 +38,6 @@ module.exports = [
       { key: "IN-GAME", label: "Follow the on-screen instructions" }
     ]
   },
-  {
-    slug: "briannas-game",
-    title: "Brianna's Game",
-    desc: "A merger game",
-    author: "EE Games",
-    hidden: true,                // page is built but not listed anywhere
-    iframeUrl: "https://green-forest-0fb98ed10.3.azurestaticapps.net/",
-    about: [
-      "A merger game that is also available on iOS and Android",
-      "Jump in and see what it's all about — there's only one way to find out."
-    ],
-    controls: [
-      { key: "MOUSE", label: "Navigate / interact" },
-      { key: "CLICK", label: "Confirm actions" }
-    ]
-  },
   // {
   //   id: 5,
   //   slug: "many-names-of-dan",
