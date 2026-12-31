@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="logo.png">
 <title>Brianna's Game — EE Games</title>
@@ -304,6 +305,11 @@
   footer .footer-links a:hover {
     color: var(--accent);
   }
+  /* No sideways scrolling on narrow screens. */
+  html, body { overflow-x: hidden; overflow-x: clip; }
+  header { gap: 16px; }
+  header .logo { white-space: nowrap; }
+  @media (max-width: 600px) { header { padding: 0 16px; } header .logo { font-size: 11px; gap: 8px; } .screenshot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
 </head>
 <body>
@@ -327,13 +333,11 @@
     <li><a href="index.html">GAMES</a></li>
     <li><a href="about.html">ABOUT</a></li>
     <li><a href="support.html">SUPPORT</a></li>
-    <li><a href="privacy-policy.html">PRIVACY POLICY</a></li>
   </ul>
 </header>
 
 <!-- PAGE HERO -->
 <div class="page-hero">
-  <a href="apps.html" class="back-link">◂ BACK TO APPS</a>
   <h1 class="page-title">BRIANNA'S <span>GAME</span></h1>
   <p class="page-sub">A merge puzzle game &nbsp;·&nbsp; Free on iOS &amp; Android</p>
 </div>
@@ -367,7 +371,7 @@
   <div class="app-section">
     <h2>ABOUT THE GAME</h2>
     <p>Brianna's Game is a merge puzzle game where you combine matching pieces to complete levels and clear the board. Simple to learn, satisfying to master.</p>
-    <p>The game is completely free to play. Ads help keep it that way — see our <a class="inline-link" href="about.html">About page</a> for more on how we keep all our games free.</p>
+    <p>The game is completely free to play. Ads help keep it that way.</p>
   </div>
 
   <div class="app-section">
@@ -401,14 +405,14 @@
     </svg>
     EE GAMES
   </a>
-  <p>Made with ❤ and too much caffeine &nbsp;·&nbsp; All games original &nbsp;·&nbsp; © 2025</p>
+  <p>Hope you enjoy playing our games &nbsp;·&nbsp; All games original &nbsp;·&nbsp; © 2025</p>
   <ul class="footer-links">
     <li><a href="index.html">GAMES</a></li>
     <li><a href="about.html">ABOUT</a></li>
     <li><a href="support.html">SUPPORT</a></li>
-    <li><a href="privacy-policy.html">PRIVACY POLICY</a></li>
   </ul>
 </footer>
 
+<script src="nav.js"></script>
 </body>
 </html>

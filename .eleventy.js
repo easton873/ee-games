@@ -3,11 +3,12 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy("images");
   eleventyConfig.addPassthroughCopy("logo.png");
+  eleventyConfig.addPassthroughCopy("site.css");
+  eleventyConfig.addPassthroughCopy("nav.js");
   // Pass through pages that haven't been migrated to templates yet
   eleventyConfig.addPassthroughCopy("about.html");
   eleventyConfig.addPassthroughCopy("support.html");
   eleventyConfig.addPassthroughCopy("privacy-policy.html");
-  eleventyConfig.addPassthroughCopy("apps.html");
   eleventyConfig.addPassthroughCopy("briannas-game-app.html");
 
   return {
