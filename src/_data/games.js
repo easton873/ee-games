@@ -13,19 +13,6 @@ module.exports = [
     ]
   },
   {
-    slug: "multiplayer-drew",
-    title: "Multiplayer Drew",
-    desc: "Play Multiplayer Drew in your browser",
-    author: "EE Games",
-    iframeUrl: "https://multiplayerdrew.eastongibson.com/",
-    about: [
-      "Play Multiplayer Drew right here in your browser."
-    ],
-    controls: [
-      { key: "IN-GAME", label: "Follow the on-screen instructions" }
-    ]
-  },
-  {
     slug: "active-miner",
     title: "Active Miner",
     desc: "Play Active Miner in your browser",
