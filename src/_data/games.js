@@ -4,7 +4,7 @@ module.exports = [
     title: "Multiplayer Trevor",
     desc: "Play Multiplayer Trevor in your browser",
     author: "EE Games",
-    iframeUrl: "https://multiplayertrevor.eastongibson.com/",
+    iframeUrl: "https://multiplayertrevor.ee-games.com/",
     about: [
       "Play Multiplayer Trevor right here in your browser."
     ],
